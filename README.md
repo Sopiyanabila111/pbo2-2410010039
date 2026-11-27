@@ -243,3 +243,33 @@ Deklarasi Penggunaan AI P07
 4.Keperluan: merapikan penulisan jawaban agar singkat dan jelas.
 
 5.Seluruh eksperimen tetap saya jalankan sendiri dan hasilnya saya verifikasi sebelum dilaporkan.
+
+
+# Eksperimen Praktikum 6 P10
+[Eksperimen Praktikum 6 P10.txt](https://github.com/user-attachments/files/35504483/Eksperimen.Praktikum.6.P10.txt)
+Jawaban Eksperimen Praktikum 6
+
+Eksperimen 1: Tabel tampil kosong ("Menampilkan 0 buku") karena new BukuDaoMemori() tidak berisi data contoh. Kelas yang perlu diubah hanya AplikasiBuku, karena controller dan view hanya mengenal interface BukuDao dan tidak peduli asal datanya.
+
+Eksperimen 2: Muncul pesan bahwa kode PBO-001 sudah dipakai, lalu dialog terbuka kembali dengan isian sebelumnya sehingga pengguna tidak perlu mengetik ulang. Ini terjadi karena controller memakai perulangan while yang membuka dialog lagi dengan isian terakhir selama kodenya masih ganda.
+
+Eksperimen 3: PanelBuku harus meng-import BukuDao. Ini melanggar MVC karena view jadi tahu cara data disimpan, padahal tugas view hanya menampilkan data. Urusan memanggil DAO seharusnya dikerjakan controller.
+
+Eksperimen 4: Kelas yang langsung gagal dikompilasi adalah BukuDaoMemori. Alasannya, kelas yang implements sebuah interface wajib mengimplementasikan semua method interface tersebut, sedangkan stokHabis() belum ditulis di sana.
+
+Eksperimen 5: Kelas yang perlu diubah adalah BukuController, dengan menambahkan listener pada tombol Cetak (PanelBuku hanya perlu getter tombolnya). Bukan PanelBuku karena menanggapi aksi pengguna adalah tugas controller, sedangkan view hanya menampilkan komponen.
+
+
+# Deklarasi Penggunaan AI P10
+[Deklarasi Penggunaan AI P10.txt](https://github.com/user-attachments/files/35504540/Deklarasi.Penggunaan.AI.P10.txt)
+Deklarasi Penggunaan AI (Tugas Individual Pertemuan 10)
+
+1: Alat yang digunakan adalah Claude (Anthropic).
+
+2: Claude dipakai untuk menjelaskan langkah pengerjaan Praktikum 1 sampai 7 dengan bahasa yang lebih mudah dipahami, termasuk alur pola MVC dan DAO.
+
+3: Claude dipakai untuk membantu menemukan penyebab error yang saya alami, yaitu warning "Cannot load component class PanelBuku", garis merah pada JendelaBuku, dan kegagalan git push.
+
+4: Claude dipakai untuk menyusun draf jawaban eksperimen Praktikum 6, yang kemudian saya sesuaikan dengan hasil percobaan saya sendiri.
+
+5: Kode program saya ketik dan susun sendiri di NetBeans berdasarkan modul praktikum, lalu saya jalankan dan uji sendiri. Saya memahami isi kode dan jawaban yang dikumpulkan.
