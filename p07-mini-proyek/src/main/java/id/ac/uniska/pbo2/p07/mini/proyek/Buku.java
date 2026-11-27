@@ -1,10 +1,4 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
 package id.ac.uniska.pbo2.p07.mini.proyek;
-
-
 
 /**
  *
@@ -14,18 +8,18 @@ public class Buku {
 
     private String kode;
     private String judul;
-    private String penulis;
-    private int tahunTerbit;
+    private String penerbit;
+    private String kategori;
     private Status status;
 
     // Konstruktor
     public Buku(String kode, String judul,
-                int tahunTerbit, String penulis) {
+                String penerbit, String kategori) {
 
         this.kode = kode;
         this.judul = judul;
-        this.tahunTerbit = tahunTerbit;
-        this.penulis = penulis;
+        this.penerbit = penerbit;
+        this.kategori = kategori;
         this.status = Status.TERSEDIA;
     }
 
@@ -47,22 +41,22 @@ public class Buku {
         this.judul = judul;
     }
 
-    // Getter dan Setter Penulis
-    public String getPenulis() {
-        return penulis;
+    // Getter dan Setter Penerbit
+    public String getPenerbit() {
+        return penerbit;
     }
 
-    public void setPenulis(String penulis) {
-        this.penulis = penulis;
+    public void setPenerbit(String penerbit) {
+        this.penerbit = penerbit;
     }
 
-    // Getter dan Setter Tahun Terbit
-    public int getTahunTerbit() {
-        return tahunTerbit;
+    // Getter dan Setter Kategori
+    public String getKategori() {
+        return kategori;
     }
 
-    public void setTahunTerbit(int tahunTerbit) {
-        this.tahunTerbit = tahunTerbit;
+    public void setKategori(String kategori) {
+        this.kategori = kategori;
     }
 
     // Getter dan Setter Status

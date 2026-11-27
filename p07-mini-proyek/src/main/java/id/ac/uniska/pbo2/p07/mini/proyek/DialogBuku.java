@@ -43,18 +43,15 @@ public class DialogBuku extends javax.swing.JDialog {
         
         if (buku != null) {
 
-            kodeField.setText(buku.getKode());
-            judulField.setText(buku.getJudul());
-            penulisField.setText(buku.getPenulis());
+    kodeField.setText(buku.getKode());
+    judulField.setText(buku.getJudul());
+    penerbitField.setText(buku.getPenerbit());
+    kategoriField.setText(buku.getKategori());
 
-            tahunField.setText(
-                String.valueOf(buku.getTahunTerbit())
-            );
-
-            statusCombo.setSelectedItem(
-                buku.getStatus().toString()
-            );
-        }
+    statusCombo.setSelectedItem(
+        buku.getStatus().toString()
+    );
+}
     }
 
     // Mengambil hasil buku
@@ -86,8 +83,8 @@ public class DialogBuku extends javax.swing.JDialog {
         isianPanel = new javax.swing.JPanel();
         kodeField = new javax.swing.JTextField();
         judulField = new javax.swing.JTextField();
-        penulisField = new javax.swing.JTextField();
-        tahunField = new javax.swing.JTextField();
+        penerbitField = new javax.swing.JTextField();
+        kategoriField = new javax.swing.JTextField();
         statusCombo = new javax.swing.JComboBox<>();
         bawahPanel = new javax.swing.JPanel();
         pesanLabel = new javax.swing.JLabel();
@@ -110,12 +107,12 @@ public class DialogBuku extends javax.swing.JDialog {
         judulLabel.setText("Judul");
         labelPanel.add(judulLabel);
 
-        penulisLabel.setLabelFor(penulisField);
-        penulisLabel.setText("Penulis");
+        penulisLabel.setLabelFor(penerbitField);
+        penulisLabel.setText("Penerbit");
         labelPanel.add(penulisLabel);
 
-        tahunLabel.setLabelFor(tahunField);
-        tahunLabel.setText("Tahun");
+        tahunLabel.setLabelFor(kategoriField);
+        tahunLabel.setText("Kategori");
         labelPanel.add(tahunLabel);
 
         statusLabel.setLabelFor(statusCombo);
@@ -127,8 +124,8 @@ public class DialogBuku extends javax.swing.JDialog {
         isianPanel.setLayout(new java.awt.GridLayout(0, 1, 0, 8));
         isianPanel.add(kodeField);
         isianPanel.add(judulField);
-        isianPanel.add(penulisField);
-        isianPanel.add(tahunField);
+        isianPanel.add(penerbitField);
+        isianPanel.add(kategoriField);
 
         statusCombo.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Tersedia", "Dipinjam" }));
         statusCombo.setToolTipText("");
@@ -173,68 +170,37 @@ public class DialogBuku extends javax.swing.JDialog {
         // TODO add your handling code here:
         
         String kode = kodeField.getText().trim();
-        String judul = judulField.getText().trim();
-        String penulis = penulisField.getText().trim();
-        String tahunText = tahunField.getText().trim();
+String judul = judulField.getText().trim();
+String penerbit = penerbitField.getText().trim();
+String kategori = kategoriField.getText().trim();
 
-        // Validasi kode dan judul
-        if (kode.isEmpty() || judul.isEmpty()) {
-            JOptionPane.showMessageDialog(
-                    this,
-                    "Kode dan judul wajib diisi!"
-            );
-            return;
-        }
+if (kode.isEmpty() || judul.isEmpty()) {
+    JOptionPane.showMessageDialog(this, "Kode dan judul wajib diisi!");
+    return;
+}
 
-        // Validasi tahun
-        int tahun;
+if (penerbit.isEmpty()) {
+    JOptionPane.showMessageDialog(this, "Nama penerbit wajib diisi!");
+    return;
+}
 
-        try {
-            tahun = Integer.parseInt(tahunText);
-        } catch (NumberFormatException e) {
-            JOptionPane.showMessageDialog(
-                    this,
-                    "Tahun harus berupa angka!"
-            );
-            return;
-        }
+if (kategori.isEmpty()) {
+    JOptionPane.showMessageDialog(this, "Kategori wajib diisi!");
+    return;
+}
 
-        int tahunSekarang
-                = java.time.Year.now().getValue();
+Buku buku = new Buku(kode, judul, penerbit, kategori);
 
-        if (tahun < 1900 || tahun > tahunSekarang) {
-            JOptionPane.showMessageDialog(
-                    this,
-                    "Tahun harus antara 1900 sampai "
-                    + tahunSekarang
-            );
-            return;
-        }
+String status = statusCombo.getSelectedItem().toString();
 
-        if (penulis.isEmpty()) {
-            JOptionPane.showMessageDialog(
-                    this,
-                    "Nama penulis wajib diisi!"
-            );
-            return;
-        }
+if (status.equals("Dipinjam")) {
+    buku.pinjam();
+}
 
-        // Membuat objek buku baru
-        Buku buku = new Buku(
-                kode, judul, tahun, penulis
-        );
+hasil = buku;
+berhasil = true;
 
-        // Mengatur status buku
-        String status = statusCombo.getSelectedItem().toString();
-
-        if (status.equals("Dipinjam")) {
-            buku.pinjam();
-        }
-
-        hasil = buku;
-        berhasil = true;
-
-        dispose();
+dispose();
     }//GEN-LAST:event_simpanButtonActionPerformed
 
     private void batalButtonActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_batalButtonActionPerformed
@@ -271,16 +237,16 @@ public class DialogBuku extends javax.swing.JDialog {
     private javax.swing.JPanel isianPanel;
     private javax.swing.JTextField judulField;
     private javax.swing.JLabel judulLabel;
+    private javax.swing.JTextField kategoriField;
     private javax.swing.JTextField kodeField;
     private javax.swing.JLabel kodeLabel;
     private javax.swing.JPanel labelPanel;
-    private javax.swing.JTextField penulisField;
+    private javax.swing.JTextField penerbitField;
     private javax.swing.JLabel penulisLabel;
     private javax.swing.JLabel pesanLabel;
     private javax.swing.JButton simpanButton;
     private javax.swing.JComboBox<String> statusCombo;
     private javax.swing.JLabel statusLabel;
-    private javax.swing.JTextField tahunField;
     private javax.swing.JLabel tahunLabel;
     private javax.swing.JPanel tombolPanel;
     // End of variables declaration//GEN-END:variables

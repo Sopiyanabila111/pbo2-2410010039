@@ -71,17 +71,17 @@
             <Component class="javax.swing.JLabel" name="penulisLabel">
               <Properties>
                 <Property name="labelFor" type="java.awt.Component" editor="org.netbeans.modules.form.ComponentChooserEditor">
-                  <ComponentRef name="penulisField"/>
+                  <ComponentRef name="penerbitField"/>
                 </Property>
-                <Property name="text" type="java.lang.String" value="Penulis"/>
+                <Property name="text" type="java.lang.String" value="Penerbit"/>
               </Properties>
             </Component>
             <Component class="javax.swing.JLabel" name="tahunLabel">
               <Properties>
                 <Property name="labelFor" type="java.awt.Component" editor="org.netbeans.modules.form.ComponentChooserEditor">
-                  <ComponentRef name="tahunField"/>
+                  <ComponentRef name="kategoriField"/>
                 </Property>
-                <Property name="text" type="java.lang.String" value="Tahun"/>
+                <Property name="text" type="java.lang.String" value="Kategori"/>
               </Properties>
             </Component>
             <Component class="javax.swing.JLabel" name="statusLabel">
@@ -111,9 +111,9 @@
             </Component>
             <Component class="javax.swing.JTextField" name="judulField">
             </Component>
-            <Component class="javax.swing.JTextField" name="penulisField">
+            <Component class="javax.swing.JTextField" name="penerbitField">
             </Component>
-            <Component class="javax.swing.JTextField" name="tahunField">
+            <Component class="javax.swing.JTextField" name="kategoriField">
             </Component>
             <Component class="javax.swing.JComboBox" name="statusCombo">
               <Properties>
