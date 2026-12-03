@@ -273,3 +273,30 @@ Deklarasi Penggunaan AI (Tugas Individual Pertemuan 10)
 4: Claude dipakai untuk menyusun draf jawaban eksperimen Praktikum 6, yang kemudian saya sesuaikan dengan hasil percobaan saya sendiri.
 
 5: Kode program saya ketik dan susun sendiri di NetBeans berdasarkan modul praktikum, lalu saya jalankan dan uji sendiri. Saya memahami isi kode dan jawaban yang dikumpulkan.
+
+
+# Tangkapan layar keluaran CrudAnggotaKonsol
+<img width="1920" height="1080" alt="Screenshot (273)" src="https://github.com/user-attachments/assets/22a28c7b-1a81-44de-8761-6253ab6ab5a9" />
+
+<img width="1920" height="1080" alt="Screenshot (274)" src="https://github.com/user-attachments/assets/9013d9a0-1fb8-490c-a195-a6102f1f293a" />
+
+# Eksperimen Praktikum 6 P11
+[Eksperimen Praktikum 6 P11.txt](https://github.com/user-attachments/files/35798908/Eksperimen.Praktikum.6.P11.txt)
+
+Jawaban Eksperimen Praktikum 6
+
+1. Laragon di-Stop, lalu jalankan UjiKoneksi
+
+Muncul pesan "Koneksi gagal: Communications link failure ...". Program tidak bisa menghubungi MySQL karena servernya mati, jadi koneksi ditolak. Error ini ditangkap oleh catch (SQLException e), sehingga program tetap berhenti dengan rapi.
+
+2. config.properties diganti menjadi config.txt
+
+Terjadi IllegalStateException dengan pesan "File config.properties tidak ditemukan. Salin config.example.properties menjadi config.properties." Exception ini berasal dari method bacaKonfigurasi() di kelas KoneksiDatabase (dipanggil lewat buka()). Karena bukan SQLException, exception ini tidak tertangkap oleh catch di UjiKoneksi dan program berhenti dengan error.
+
+3. Kode PBO-101 diubah menjadi PBO-001
+
+INSERT ditolak karena kode PBO-001 sudah ada di tabel buku (buku Core Java Fundamentals). Constraint yang bekerja adalah UNIQUE pada kolom kode, yang melarang ada dua buku dengan kode yang sama. MySQL melempar SQLIntegrityConstraintViolationException dengan pesan Duplicate entry 'PBO-001' for key ....
+
+4. Baris ps.setString(1, "%" + kata + "%") dihapus
+
+Terjadi SQLException dengan pesan seperti "No value specified for parameter 1". Pada query WHERE judul LIKE ?, tanda tanya adalah parameter yang wajib diisi. Tanpa setString, nilainya tidak ada, sehingga query gagal dijalankan saat executeQuery().
