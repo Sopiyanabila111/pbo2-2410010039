@@ -275,7 +275,7 @@ Deklarasi Penggunaan AI (Tugas Individual Pertemuan 10)
 5: Kode program saya ketik dan susun sendiri di NetBeans berdasarkan modul praktikum, lalu saya jalankan dan uji sendiri. Saya memahami isi kode dan jawaban yang dikumpulkan.
 
 
-# Tangkapan layar keluaran CrudAnggotaKonsol
+# Tangkapan layar keluaran CrudAnggotaKonsol P11
 <img width="1920" height="1080" alt="Screenshot (273)" src="https://github.com/user-attachments/assets/22a28c7b-1a81-44de-8761-6253ab6ab5a9" />
 
 <img width="1920" height="1080" alt="Screenshot (274)" src="https://github.com/user-attachments/assets/9013d9a0-1fb8-490c-a195-a6102f1f293a" />
