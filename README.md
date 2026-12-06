@@ -302,11 +302,14 @@ INSERT ditolak karena kode PBO-001 sudah ada di tabel buku (buku Core Java Funda
 Terjadi SQLException dengan pesan seperti "No value specified for parameter 1". Pada query WHERE judul LIKE ?, tanda tanya adalah parameter yang wajib diisi. Tanpa setString, nilainya tidak ada, sehingga query gagal dijalankan saat executeQuery().
 
 # Deklarasi Penggunaan AI
-[Deklarasi penggunaan AI P11.txt](https://github.com/user-attachments/files/35934481/Deklarasi.penggunaan.AI.P11.txt)
+[Deklarasi penggunaan AI P11.txt](https://github.com/user-attachments/files/35934510/Deklarasi.penggunaan.AI.P11.txt)
 Alat yang digunakan: Claude (Anthropic).
 
 Saya menggunakan Claude (Anthropic) untuk: 
 (1) menjelaskan langkah praktikum dan konsep file konfigurasi,
+
 (2) membantu menyusun kode KoneksiDatabase, UjiKoneksi, CrudBukuKonsol, DemoSqlInjection, dan CrudAnggotaKonsol,
+
 (3) membantu mencari penyebab dan solusi error (Maven, database tidak ditemukan, Git), 
+
 (4) menyusun draf jawaban eksperimen Praktikum 6. Seluruh kode saya jalankan dan uji sendiri di komputer saya, dan saya dapat menjelaskan cara kerjanya.
