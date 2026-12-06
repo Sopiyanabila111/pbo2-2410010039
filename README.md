@@ -1,4 +1,4 @@
-# P01 SCREENSHOOT Lingkungan Java, Maven, Git
+[Deklarasi penggunaan AI P11.txt](https://github.com/user-attachments/files/35934469/Deklarasi.penggunaan.AI.P11.txt)# P01 SCREENSHOOT Lingkungan Java, Maven, Git
 <img width="1920" height="1080" alt="Screenshot (230)" src="https://github.com/user-attachments/assets/7f7db4aa-2f7b-431f-b340-e308ef6b1e70" />
 <img width="1920" height="1080" alt="Screenshot (231)" src="https://github.com/user-attachments/assets/80ff49c3-0a91-4cb6-9feb-01fa45a88485" />
 <img width="425" height="92" alt="Screenshot 2026-09-19 194815" src="https://github.com/user-attachments/assets/18b2060f-9fc3-42e3-a1cb-a20c9814cfa0" />
@@ -300,3 +300,13 @@ INSERT ditolak karena kode PBO-001 sudah ada di tabel buku (buku Core Java Funda
 4. Baris ps.setString(1, "%" + kata + "%") dihapus
 
 Terjadi SQLException dengan pesan seperti "No value specified for parameter 1". Pada query WHERE judul LIKE ?, tanda tanya adalah parameter yang wajib diisi. Tanpa setString, nilainya tidak ada, sehingga query gagal dijalankan saat executeQuery().
+
+# Deklarasi Penggunaan AI
+[Deklarasi penggunaan AI P11.txt](https://github.com/user-attachments/files/35934481/Deklarasi.penggunaan.AI.P11.txt)
+Alat yang digunakan: Claude (Anthropic).
+
+Saya menggunakan Claude (Anthropic) untuk: 
+(1) menjelaskan langkah praktikum dan konsep file konfigurasi,
+(2) membantu menyusun kode KoneksiDatabase, UjiKoneksi, CrudBukuKonsol, DemoSqlInjection, dan CrudAnggotaKonsol,
+(3) membantu mencari penyebab dan solusi error (Maven, database tidak ditemukan, Git), 
+(4) menyusun draf jawaban eksperimen Praktikum 6. Seluruh kode saya jalankan dan uji sendiri di komputer saya, dan saya dapat menjelaskan cara kerjanya.
