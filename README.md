@@ -301,7 +301,7 @@ INSERT ditolak karena kode PBO-001 sudah ada di tabel buku (buku Core Java Funda
 
 Terjadi SQLException dengan pesan seperti "No value specified for parameter 1". Pada query WHERE judul LIKE ?, tanda tanya adalah parameter yang wajib diisi. Tanpa setString, nilainya tidak ada, sehingga query gagal dijalankan saat executeQuery().
 
-# Deklarasi Penggunaan AI
+# Deklarasi Penggunaan AI P11
 [Deklarasi penggunaan AI P11.txt](https://github.com/user-attachments/files/35934510/Deklarasi.penggunaan.AI.P11.txt)
 Alat yang digunakan: Claude (Anthropic).
 
