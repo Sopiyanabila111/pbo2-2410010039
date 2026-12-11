@@ -1,4 +1,4 @@
-[Deklarasi penggunaan AI P11.txt](https://github.com/user-attachments/files/35934469/Deklarasi.penggunaan.AI.P11.txt)# P01 SCREENSHOOT Lingkungan Java, Maven, Git
+# P01 SCREENSHOOT Lingkungan Java, Maven, Git
 <img width="1920" height="1080" alt="Screenshot (230)" src="https://github.com/user-attachments/assets/7f7db4aa-2f7b-431f-b340-e308ef6b1e70" />
 <img width="1920" height="1080" alt="Screenshot (231)" src="https://github.com/user-attachments/assets/80ff49c3-0a91-4cb6-9feb-01fa45a88485" />
 <img width="425" height="92" alt="Screenshot 2026-09-19 194815" src="https://github.com/user-attachments/assets/18b2060f-9fc3-42e3-a1cb-a20c9814cfa0" />
@@ -314,3 +314,35 @@ Saya menggunakan Claude (Anthropic) untuk:
 (3) membantu mencari penyebab dan solusi error (Maven, database tidak ditemukan, Git), 
 
 (4) menyusun draf jawaban eksperimen Praktikum 6. Seluruh kode saya jalankan dan uji sendiri di komputer saya, dan saya dapat menjelaskan cara kerjanya.
+
+
+# Eksperimen Praktikum 6 P12
+[Jawaban Eksperimen Praktikum 6 P12.txt](https://github.com/user-attachments/files/36219986/Jawaban.Eksperimen.Praktikum.6.P12.txt)
+Jawaban Eksperimen Praktikum 6 (P12)
+
+1. Tambah buku, tutup aplikasi, jalankan lagi. Bandingkan dengan P10.
+Buku yang ditambahkan masih ada setelah aplikasi dijalankan ulang, karena tersimpan di tabel buku di MySQL. Di P10 data hanya ada di List di memori, jadi hilang dan kembali ke data contoh saat aplikasi ditutup.
+
+2. Hapus PBO-001. Mengapa ditolak, dan dari mana pesannya?
+PBO-001 sudah punya riwayat di tabel peminjaman (terhubung lewat foreign key), sehingga MySQL menolak dengan SQLIntegrityConstraintViolationException. Exception itu ditangkap di BukuDaoJdbc.hapus() dan dibungkus menjadi DataAksesException berpesan "Buku tidak dapat dihapus karena sudah memiliki riwayat peminjaman." Pesan itu ditampilkan oleh BukuController.jalankan() lewat view.tampilkanKesalahan().
+
+3. Stop Laragon, klik Cari. Pesan apa yang muncul?
+Muncul pesan "Data buku gagal dibaca." beserta detail Communications link failure. Pesan dibuat di method query() pada BukuDaoJdbc. Aplikasi tidak berhenti karena controller menangkapnya di jalankan().
+
+4. UPDATE judul di HeidiSQL, lalu klik Cari. Mengapa tabel langsung berubah?
+Setiap klik Cari, aplikasi menjalankan SELECT baru ke MySQL. Aplikasi tidak menyimpan salinan data sendiri, jadi perubahan dari HeidiSQL ikut terbaca.
+
+5. Ganti ke BukuDaoMemori.denganContoh(). Apakah aplikasi masih berjalan saat MySQL mati?
+Ya. BukuDaoMemori hanya memakai List di memori dan tidak butuh MySQL. Controller dan view tidak peduli sumber datanya, cukup mengganti satu baris.
+
+# Deklarasi AI P12
+[Deklarasi penggunaan AI P12.txt](https://github.com/user-attachments/files/36220038/Deklarasi.penggunaan.AI.P12.txt)
+Alat yang digunakan: Claude (Anthropic).
+
+Keperluan penggunaan:
+
+1. Menjelaskan langkah-langkah praktikum P12 dengan bahasa yang lebih mudah dipahami.
+
+2. Membantu menuliskan kode Database, DataAksesException, BukuDaoJdbc, BukuController, dan perubahan pada AplikasiBuku, mengikuti modul.
+
+3. Membantu Menyusun draf jawaban eksperimen Praktikum 6 agar bahasanya mudah di pahami dan jelas.
