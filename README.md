@@ -1,4 +1,4 @@
-[Deklarasi penggunaan AI P11.txt](https://github.com/user-attachments/files/35934469/Deklarasi.penggunaan.AI.P11.txt)# P01 SCREENSHOOT Lingkungan Java, Maven, Git
+# P01 SCREENSHOOT Lingkungan Java, Maven, Git
 <img width="1920" height="1080" alt="Screenshot (230)" src="https://github.com/user-attachments/assets/7f7db4aa-2f7b-431f-b340-e308ef6b1e70" />
 <img width="1920" height="1080" alt="Screenshot (231)" src="https://github.com/user-attachments/assets/80ff49c3-0a91-4cb6-9feb-01fa45a88485" />
 <img width="425" height="92" alt="Screenshot 2026-09-19 194815" src="https://github.com/user-attachments/assets/18b2060f-9fc3-42e3-a1cb-a20c9814cfa0" />
@@ -22,13 +22,13 @@
 # P03 SCREENSHOOT Komponen GUI Swing
 <img width="791" height="479" alt="Screenshot 2026-10-02 210007" src="https://github.com/user-attachments/assets/f4c89c9d-772f-40be-9e63-28a2cf2da046" />
 
-# Mode Terang
+### Mode Terang
 <img width="457" height="341" alt="Screenshot 2026-10-02 205824" src="https://github.com/user-attachments/assets/7f168c6c-97b0-4828-a3ab-907a38ad38b8" />
 
-# Mode Gelap
+### Mode Gelap
 <img width="571" height="392" alt="Screenshot 2026-10-02 205829" src="https://github.com/user-attachments/assets/91ae0238-c498-40e4-aedd-6a964b35e78d" />
  
-# Pertanyaan Refleksi P03
+### Pertanyaan Refleksi P03
 [G. Pertanyaan Refleksi.txt](https://github.com/user-attachments/files/33806997/G.Pertanyaan.Refleksi.txt)
 
 1.Top-level container = wadah utama, contoh JFrame.
@@ -43,12 +43,13 @@ Atomic component = komponen yang langsung digunakan, contoh JButton.
 
 5.Agar FlatLaf aktif terlebih dahulu sebelum tampilan form dibuat.
 
+
 # P04 SCREENSHOOT Layout Manager
 <img width="1920" height="1080" alt="Screenshot (236)" src="https://github.com/user-attachments/assets/cb8399ed-1a9a-4448-bc45-e949ee41c0fd" />
 <img width="1920" height="1080" alt="Screenshot (237)" src="https://github.com/user-attachments/assets/5abdc006-8191-4151-b310-0be9fa0aea61" />
 <img width="1920" height="1080" alt="Screenshot (238)" src="https://github.com/user-attachments/assets/5ade7210-b1a2-4460-ade3-fd51aa0048b7" />
 
-# Eksperimen Praktikum 2 P04
+### Eksperimen Praktikum 2 P04
 [Eksperimen Praktikum 2.txt](https://github.com/user-attachments/files/33807151/Eksperimen.Praktikum.2.txt)
 1. flowPanel: Alignment = Center, jendela dikecilkan
 Dengan alignment Center, komponen di setiap baris diposisikan di tengah panel, bukan rata kiri (default LEADING/LEFT) atau rata kanan.
@@ -60,7 +61,7 @@ Saat jendela dikecilkan, FlowLayout melakukan wrap: komponen yang tidak muat pin
 Setelah maximumSize lebar diisi 32767 (praktis tak terbatas), tombol boleh melebar sampai selebar panel, sehingga semua tombol melebar mengisi lebar panel dan menjadi sama lebar, serta ikut menyesuaikan saat jendela diubah ukurannya.
 Tinggi tetap sama dengan tinggi tombol, jadi tombol tidak ikut memanjang secara vertikal.
 
-# Eksperimen Praktikum 4 P04
+### Eksperimen Praktikum 4 P04
 [Eksperimen Praktikum 4.txt](https://github.com/user-attachments/files/33807180/Eksperimen.Praktikum.4.txt)
 1. Weight X namaField = 0.0, lalu jendela dilebarkan
 Weight X menentukan siapa yang mendapat sisa ruang horizontal saat jendela melebar. Dengan nilai 0.0, namaField tidak mendapat bagian tambahan, jadi lebarnya tetap seperti ukuran awal (preferred size) dan tidak ikut memanjang. Ruang kosong akan dibiarkan di samping, atau diberikan ke komponen lain yang weight X-nya lebih dari 0. Sebelumnya (misalnya 1.0), isian ikut melebar mengikuti jendela.
@@ -73,7 +74,7 @@ Perbedaan utamanya: North membuat form tidak melar secara vertikal, Center membu
 3. Menghapus setMinimumSize(getSize()), lalu jendela dikecilkan sekecil mungkin
 Tanpa batas ukuran minimum, jendela bisa dikecilkan melebihi ruang yang dibutuhkan isinya. Yang rusak lebih dulu biasanya isian dan label yang paling lebar: teks mulai terpotong (muncul “...” pada label atau tombol), JTextField menyusut menjadi sangat sempit, dan komponen di baris bawah mulai tertutup atau hilang karena layout kehabisan ruang. Pada akhirnya jendela bisa menyusut sampai hanya tersisa title bar. Baris setMinimumSize(getSize()) mencegah semua itu dengan mengunci ukuran terkecil sebesar ukuran awal jendela.
 
-# Pertanyaan Refleksi P04
+### Pertanyaan Refleksi P04
 [G. Pertanyaan Refleksi P4.txt](https://github.com/user-attachments/files/33807065/G.Pertanyaan.Refleksi.P4.txt)
 
 1. Mengapa Null Layout dan Absolute Layout dihindari?
@@ -94,7 +95,7 @@ Jika formPanel langsung diletakkan di Center, form akan dipaksa mengisi seluruh 
 Konsistensi (alignment dan susunan seragam): semua label rata kiri dalam satu kolom dan semua isian sejajar di kolom kedua. Bukti: pada GridBagLayout, label memakai gridx = 0 dan field memakai gridx = 1 dengan anchor yang sama, serta insets seragam untuk setiap baris.
 Responsif (menyesuaikan ukuran jendela): isian ikut memanjang saat jendela dilebarkan. Bukti: weightx = 1.0 dan fill = HORIZONTAL pada field, serta setMinimumSize(getSize()) agar jendela tidak mengecil sampai komponen rusak.
 
-# Deklarasi Penggunaan AI
+### Deklarasi Penggunaan AI
 [Deklarasi Penggunaan AI.txt](https://github.com/user-attachments/files/33807285/Deklarasi.Penggunaan.AI.txt)
 
 Alat yang digunakan: Claude (Anthropic).
@@ -126,7 +127,7 @@ Alat yang digunakan: Claude (Anthropic).
 
 <img width="288" height="444" alt="Screenshot 2026-10-20 160652" src="https://github.com/user-attachments/assets/b5f07a03-87cf-4d70-8540-69088c3f9448" />
 
-# Eksperimen Praktikum 3 Konversi Suhu
+### Eksperimen Praktikum 3 Konversi Suhu
 [Eksperimen Praktikum 3 Konversi Suhu.txt](https://github.com/user-attachments/files/33706902/Eksperimen.Praktikum.3.Konversi.Suhu.txt)
 1. Pesan tercetak berapa kali?
 Dua kali setiap pilihan diganti. ItemEvent dipicu satu kali untuk item lama yang berubah menjadi DESELECTED, dan satu kali lagi untuk item baru yang menjadi SELECTED. Pemeriksaan getStateChange() == SELECTED tadinya menyaring agar hanya satu yang diproses.
@@ -137,7 +138,7 @@ keyPressed terpicu saat tombol ditekan, sebelum karakter dimasukkan ke dalam isi
 3. Apa yang muncul di Output?
 Muncul NumberFormatException (misalnya java.lang.NumberFormatException: For input string: "a") beserta stack trace. Ini terjadi karena Double.parseDouble() gagal mengubah huruf menjadi angka dan tidak ada catch yang menangkapnya. Program tidak berhenti, tetapi konversi tidak berjalan dan hasil tidak diperbarui.
 
-# Eksperimen Praktikum 4 Kalkulator Sederhana
+### Eksperimen Praktikum 4 Kalkulator Sederhana
 [Eksperimen Praktikum 4 Kalkulator Sederhana.txt](https://github.com/user-attachments/files/33706930/Eksperimen.Praktikum.4.Kalkulator.Sederhana.txt)
 
 1. Berapa kali pesan tercetak?
@@ -153,15 +154,15 @@ Karena method Hapus memanggil requestFocus() pada isian pertama setelah mengoson
 
 # P06 SCREENSHOOT Validasi Input
 
-# Tangkapan layar (screenshot) form dengan pesan kesalahan
+### Tangkapan layar (screenshot) form dengan pesan kesalahan
 <img width="349" height="417" alt="Screenshot 2026-10-31 164118" src="https://github.com/user-attachments/assets/b46dfcc1-b38e-4d98-92a4-27204d853d21" />
 
-# Tangkapan layar (screenshot) jendela Navigator yang memperlihatkan label pesan
+### Tangkapan layar (screenshot) jendela Navigator yang memperlihatkan label pesan
 <img width="224" height="419" alt="Screenshot 2026-10-31 164838" src="https://github.com/user-attachments/assets/3edc5dbc-2ccd-4922-9b7b-16ebceb370a4" />
 
 <img width="194" height="293" alt="Screenshot 2026-10-31 164846" src="https://github.com/user-attachments/assets/ea5ff292-3706-4377-8d07-8e7f587f3da5" />
 
-# Eksperimen Praktikum 4 P06
+### Eksperimen Praktikum 4 P06
 [EKSPERIMEN PRAKTIKUM 4 P06.txt](https://github.com/user-attachments/files/34213230/EKSPERIMEN.PRAKTIKUM.4.P06.txt)
 EKSPERIMEN PRAKTIKUM 4 P06
 
@@ -188,7 +189,7 @@ Ya, data tetap ada. Dialog konfirmasi (JOptionPane) hanya melanjutkan pengosonga
 
 <img width="850" height="376" alt="Screenshot 2026-10-31 175542" src="https://github.com/user-attachments/assets/5573c362-a637-4afe-b02e-997fe1601cd2" />
 
-# Deklarasi penggunaan AI
+### Deklarasi penggunaan AI
 [Deklarasi Penggunaan AI P06.txt](https://github.com/user-attachments/files/34213355/Deklarasi.Penggunaan.AI.P06.txt)
 Deklarasi Penggunaan AI P06
 
@@ -227,10 +228,10 @@ Akan muncul NullPointerException. Di dalam initComponents(), komponen (misalnya 
 
 # P07 Mini Proyek
 
-# Tautan video Demo Mini Proyek P07
+### Tautan video Demo Mini Proyek P07
 https://drive.google.com/file/d/1YP5iYkJAOW_RSr7tRZzU-F4cn3ScY8gS/view?usp=drivesdk
 
-# Deklarasi penggunaan AI
+### Deklarasi penggunaan AI
 [Deklarasi Penggunaan AI P07.txt](https://github.com/user-attachments/files/34213331/Deklarasi.Penggunaan.AI.P07.txt)
 Deklarasi Penggunaan AI P07
 
@@ -260,7 +261,7 @@ Eksperimen 4: Kelas yang langsung gagal dikompilasi adalah BukuDaoMemori. Alasan
 Eksperimen 5: Kelas yang perlu diubah adalah BukuController, dengan menambahkan listener pada tombol Cetak (PanelBuku hanya perlu getter tombolnya). Bukan PanelBuku karena menanggapi aksi pengguna adalah tugas controller, sedangkan view hanya menampilkan komponen.
 
 
-# Deklarasi Penggunaan AI P10
+### Deklarasi Penggunaan AI P10
 [Deklarasi Penggunaan AI P10.txt](https://github.com/user-attachments/files/35504540/Deklarasi.Penggunaan.AI.P10.txt)
 Deklarasi Penggunaan AI (Tugas Individual Pertemuan 10)
 
@@ -280,7 +281,7 @@ Deklarasi Penggunaan AI (Tugas Individual Pertemuan 10)
 
 <img width="1920" height="1080" alt="Screenshot (274)" src="https://github.com/user-attachments/assets/9013d9a0-1fb8-490c-a195-a6102f1f293a" />
 
-# Eksperimen Praktikum 6 P11
+### Eksperimen Praktikum 6 P11
 [Eksperimen Praktikum 6 P11.txt](https://github.com/user-attachments/files/35798908/Eksperimen.Praktikum.6.P11.txt)
 
 Jawaban Eksperimen Praktikum 6
@@ -301,7 +302,7 @@ INSERT ditolak karena kode PBO-001 sudah ada di tabel buku (buku Core Java Funda
 
 Terjadi SQLException dengan pesan seperti "No value specified for parameter 1". Pada query WHERE judul LIKE ?, tanda tanya adalah parameter yang wajib diisi. Tanpa setString, nilainya tidak ada, sehingga query gagal dijalankan saat executeQuery().
 
-# Deklarasi Penggunaan AI
+### Deklarasi Penggunaan AI P11
 [Deklarasi penggunaan AI P11.txt](https://github.com/user-attachments/files/35934510/Deklarasi.penggunaan.AI.P11.txt)
 Alat yang digunakan: Claude (Anthropic).
 
@@ -314,3 +315,49 @@ Saya menggunakan Claude (Anthropic) untuk:
 (3) membantu mencari penyebab dan solusi error (Maven, database tidak ditemukan, Git), 
 
 (4) menyusun draf jawaban eksperimen Praktikum 6. Seluruh kode saya jalankan dan uji sendiri di komputer saya, dan saya dapat menjelaskan cara kerjanya.
+
+
+# Eksperimen Praktikum 6 P12
+[Jawaban Eksperimen Praktikum 6 P12.txt](https://github.com/user-attachments/files/36219986/Jawaban.Eksperimen.Praktikum.6.P12.txt)
+Jawaban Eksperimen Praktikum 6 (P12)
+
+1. Tambah buku, tutup aplikasi, jalankan lagi. Bandingkan dengan P10.
+Buku yang ditambahkan masih ada setelah aplikasi dijalankan ulang, karena tersimpan di tabel buku di MySQL. Di P10 data hanya ada di List di memori, jadi hilang dan kembali ke data contoh saat aplikasi ditutup.
+
+2. Hapus PBO-001. Mengapa ditolak, dan dari mana pesannya?
+PBO-001 sudah punya riwayat di tabel peminjaman (terhubung lewat foreign key), sehingga MySQL menolak dengan SQLIntegrityConstraintViolationException. Exception itu ditangkap di BukuDaoJdbc.hapus() dan dibungkus menjadi DataAksesException berpesan "Buku tidak dapat dihapus karena sudah memiliki riwayat peminjaman." Pesan itu ditampilkan oleh BukuController.jalankan() lewat view.tampilkanKesalahan().
+
+3. Stop Laragon, klik Cari. Pesan apa yang muncul?
+Muncul pesan "Data buku gagal dibaca." beserta detail Communications link failure. Pesan dibuat di method query() pada BukuDaoJdbc. Aplikasi tidak berhenti karena controller menangkapnya di jalankan().
+
+4. UPDATE judul di HeidiSQL, lalu klik Cari. Mengapa tabel langsung berubah?
+Setiap klik Cari, aplikasi menjalankan SELECT baru ke MySQL. Aplikasi tidak menyimpan salinan data sendiri, jadi perubahan dari HeidiSQL ikut terbaca.
+
+5. Ganti ke BukuDaoMemori.denganContoh(). Apakah aplikasi masih berjalan saat MySQL mati?
+Ya. BukuDaoMemori hanya memakai List di memori dan tidak butuh MySQL. Controller dan view tidak peduli sumber datanya, cukup mengganti satu baris.
+
+### Deklarasi AI P12
+[Deklarasi penggunaan AI P12.txt](https://github.com/user-attachments/files/36220038/Deklarasi.penggunaan.AI.P12.txt)
+Alat yang digunakan: Claude (Anthropic).
+
+Keperluan penggunaan:
+
+1. Menjelaskan langkah-langkah praktikum P12 dengan bahasa yang lebih mudah dipahami.
+
+2. Membantu menuliskan kode Database, DataAksesException, BukuDaoJdbc, BukuController, dan perubahan pada AplikasiBuku, mengikuti modul.
+
+3. Membantu Menyusun draf jawaban eksperimen Praktikum 6 agar bahasanya mudah di pahami dan jelas.
+
+
+# Eksperimen Praktikum 6 P13
+
+
+### Tangkapan layar (screenshot) panel Test Results yang menunjukkan 29 dan 33 test
+<img width="693" height="439" alt="Screenshot 2026-12-16 180022" src="https://github.com/user-attachments/assets/8e2b90d3-07fb-4194-a8f1-65d0843047cc" />
+<img width="1920" height="1080" alt="Screenshot (391)" src="https://github.com/user-attachments/assets/0cb68098-2ca7-4b1e-bb19-83a758e9321b" />
+<img width="1920" height="1080" alt="Screenshot (392)" src="https://github.com/user-attachments/assets/4ad3dcac-328a-47d2-9ab3-61f82c1afef9" />
+<img width="1920" height="1080" alt="Screenshot (393)" src="https://github.com/user-attachments/assets/2f70871c-f3c0-4aed-b16d-c9b9b62496e6" />
+
+
+
+
