@@ -354,10 +354,10 @@ Keperluan penggunaan:
 
 ### Tangkapan layar (screenshot) panel Test Results yang menunjukkan 29 dan 33 test
 <img width="693" height="439" alt="Screenshot 2026-12-16 180022" src="https://github.com/user-attachments/assets/8e2b90d3-07fb-4194-a8f1-65d0843047cc" />
+<img width="1920" height="1080" alt="Screenshot (391)" src="https://github.com/user-attachments/assets/0cb68098-2ca7-4b1e-bb19-83a758e9321b" />
+<img width="1920" height="1080" alt="Screenshot (392)" src="https://github.com/user-attachments/assets/4ad3dcac-328a-47d2-9ab3-61f82c1afef9" />
+<img width="1920" height="1080" alt="Screenshot (393)" src="https://github.com/user-attachments/assets/2f70871c-f3c0-4aed-b16d-c9b9b62496e6" />
 
-<img width="1920" height="1080" alt="Screenshot (393)" src="https://github.com/user-attachments/assets/208f2c39-44a1-4488-8f72-717d890065ad" />
 
-<img width="1920" height="1080" alt="Screenshot (391)" src="https://github.com/user-attachments/assets/6049615c-5172-478b-98e1-e2691386831f" />
 
-<img width="1920" height="1080" alt="Screenshot (392)" src="https://github.com/user-attachments/assets/152116df-9d4c-45ad-b1f4-42bbcd19d010" />
 
