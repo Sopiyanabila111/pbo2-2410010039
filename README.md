@@ -352,7 +352,7 @@ Keperluan penggunaan:
 # Eksperimen Praktikum 6 P13
 
 
-### Tangkapan layar (screenshot) panel Test Results yang menunjukkan 29 dan 33 test
+### Tangkapan layar (screenshot) panel Test Results yang menunjukkan 29 dan 33 test (Method perpanjang)
 <img width="693" height="439" alt="Screenshot 2026-12-16 180022" src="https://github.com/user-attachments/assets/8e2b90d3-07fb-4194-a8f1-65d0843047cc" />
 <img width="1920" height="1080" alt="Screenshot (391)" src="https://github.com/user-attachments/assets/0cb68098-2ca7-4b1e-bb19-83a758e9321b" />
 <img width="1920" height="1080" alt="Screenshot (392)" src="https://github.com/user-attachments/assets/4ad3dcac-328a-47d2-9ab3-61f82c1afef9" />
