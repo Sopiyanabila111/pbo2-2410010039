@@ -350,13 +350,64 @@ Keperluan penggunaan:
 
 
 # Eksperimen Praktikum 6 P13
+[Eksperimen Praktikum 6 P13.txt](https://github.com/user-attachments/files/36437325/Eksperimen.Praktikum.6.P13.txt)
+Hasil eksperimen Praktikum 6 P13
+
+Eksperimen 1: DENDA_PER_HARI diubah menjadi 2000
+Hasil: 3 test gagal, 26 lulus.
+Test yang gagal:
+- kembaliTerlambatDikenaiDenda: expected: <3000> but was: <6000>
+- hitungDendaSesuaiHariTerlambat (1 hari): expected: <1000> but was: <2000>
+- hitungDendaSesuaiHariTerlambat (5 hari): expected: <5000> but was: <10000>
+Penjelasan: Test menetapkan denda Rp1.000 per hari, sehingga perubahan tarif membuat semua perhitungan denda tidak cocok dengan angka yang diharapkan. Data dengan denda 0 tetap lulus karena hasilnya 0 berapa pun tarifnya.
+
+Eksperimen 2: Math.max(0, hariTerlambat) dihapus
+Hasil: 1 test gagal, 28 lulus.
+Test yang gagal:
+- hitungDendaSesuaiHariTerlambat (kembali -2 hari): expected: <0> but was: <-2000>
+Penjelasan: Buku yang dikembalikan sebelum jatuh tempo menghasilkan selisih hari negatif sehingga denda menjadi negatif. Math.max(0, ...) memastikan denda minimal 0.
+
+Eksperimen 3: Pemeriksaan sudahKembali() di kembalikan dijadikan komentar
+Hasil: 1 test gagal, 28 lulus.
+Test yang gagal:
+- kembalikanDuaKaliDitolak: Expected AturanPeminjamanException to be thrown, but nothing was thrown.
+Penjelasan: Tanpa pemeriksaan itu, buku bisa dikembalikan dua kali dan stok bertambah dua kali untuk satu peminjaman.
+
+Eksperimen 4: @BeforeEach dihapus pada PeminjamanServiceTest
+Hasil: 8 test gagal, 21 lulus.
+Test yang gagal:
+- Delapan test yang memakai service, buku, atau anggota: java.lang.NullPointerException
+Empat test hitungDendaSesuaiHariTerlambat tetap lulus karena hitungDenda bersifat static dan tidak memakai objek dari siapkanData().
+Penjelasan: Tanpa @BeforeEach, siapkanData() tidak dipanggil sehingga semua variabel bernilai null dan memicu NullPointerException.
+
+Ringkasan:
+1. Denda 2000: 3 test gagal, besar denda tidak sesuai harapan test.
+2. Hapus Math.max: 1 test gagal, denda negatif jika kembali lebih awal.
+3. Komentari sudahKembali(): 1 test gagal, pengembalian ganda tidak ditolak.
+4. Hapus @BeforeEach: 8 test gagal, data awal tidak disiapkan.
+
+### Tangkapan layar (screenshot) panel Test Results yang menunjukkan 33 test (Method perpanjang) P13
+<img width="1920" height="1080" alt="Screenshot (400)" src="https://github.com/user-attachments/assets/148fdcea-8904-46cb-9959-440779ee7932" />
+<img width="1920" height="1080" alt="Screenshot (401)" src="https://github.com/user-attachments/assets/05181c2b-f3ee-40c0-b379-37436efed606" />
+<img width="1920" height="1080" alt="Screenshot (402)" src="https://github.com/user-attachments/assets/bd5e0062-be9a-4040-9a3d-cd4f9b977744" />
+
+### Deklarasi AI P13
+[Deklarasi Penggunaan AI P13.txt](https://github.com/user-attachments/files/36437448/Deklarasi.Penggunaan.AI.P13.txt)
+Alat yang digunakan: Claude (Anthropic).
+
+Keperluan penggunaan:
+
+1. Menjelaskan langkah-langkah praktikum P13 dengan bahasa yang lebih mudah dipahami.
+
+2. Membantu mengatasi kendala di NetBeans, yaitu memunculkan Test Packages, membuat package util dan service, serta menempatkan method perpanjang pada PeminjamanService.java, mengikuti modul.
+
+3. Membantu menyusun draf jawaban eksperimen Praktikum 6 agar bahasanya mudah dipahami dan jelas.
 
 
-### Tangkapan layar (screenshot) panel Test Results yang menunjukkan 29 dan 33 test (Method perpanjang)
-<img width="693" height="439" alt="Screenshot 2026-12-16 180022" src="https://github.com/user-attachments/assets/8e2b90d3-07fb-4194-a8f1-65d0843047cc" />
-<img width="1920" height="1080" alt="Screenshot (391)" src="https://github.com/user-attachments/assets/0cb68098-2ca7-4b1e-bb19-83a758e9321b" />
-<img width="1920" height="1080" alt="Screenshot (392)" src="https://github.com/user-attachments/assets/4ad3dcac-328a-47d2-9ab3-61f82c1afef9" />
-<img width="1920" height="1080" alt="Screenshot (393)" src="https://github.com/user-attachments/assets/2f70871c-f3c0-4aed-b16d-c9b9b62496e6" />
+
+
+
+
 
 
 
