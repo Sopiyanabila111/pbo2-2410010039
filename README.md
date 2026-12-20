@@ -440,7 +440,7 @@ Jawaban Eksperimen Tugas 2 P14
    awal] sampai [tanggal akhir]" tampil di bagian atas, dan nomor halaman ("Halaman 1")
    tampil di bagian bawah setiap halaman.
 
-### Tangkapan layar (screenshot) Test Results
+### Tangkapan layar (screenshot) Test Results, 43 test lulus (39 test modul + 4 test PerpanjanganTest dari P13)
 <img width="1920" height="1080" alt="Screenshot (437)" src="https://github.com/user-attachments/assets/fe6e1df7-01b5-4a7e-a4ef-938ba6a41857" />
 
 ### Deklarasi Penggunaan AI P14
