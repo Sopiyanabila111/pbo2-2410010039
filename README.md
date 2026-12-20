@@ -1,4 +1,4 @@
-# P01 SCREENSHOOT Lingkungan Java, Maven, Git
+[Eksperimen Praktikum 6 P14.txt](https://github.com/user-attachments/files/36612668/Eksperimen.Praktikum.6.P14.txt)# P01 SCREENSHOOT Lingkungan Java, Maven, Git
 <img width="1920" height="1080" alt="Screenshot (230)" src="https://github.com/user-attachments/assets/7f7db4aa-2f7b-431f-b340-e308ef6b1e70" />
 <img width="1920" height="1080" alt="Screenshot (231)" src="https://github.com/user-attachments/assets/80ff49c3-0a91-4cb6-9feb-01fa45a88485" />
 <img width="425" height="92" alt="Screenshot 2026-09-19 194815" src="https://github.com/user-attachments/assets/18b2060f-9fc3-42e3-a1cb-a20c9814cfa0" />
@@ -402,6 +402,59 @@ Keperluan penggunaan:
 2. Membantu mengatasi kendala di NetBeans, yaitu memunculkan Test Packages, membuat package util dan service, serta menempatkan method perpanjang pada PeminjamanService.java, mengikuti modul.
 
 3. Membantu menyusun draf jawaban eksperimen Praktikum 6 agar bahasanya mudah dipahami dan jelas.
+
+
+
+# Jawaban Eksperimen Praktikum 6 P14
+[Eksperimen Praktikum 6 P14.txt](https://github.com/user-attachments/files/36612686/Eksperimen.Praktikum.6.P14.txt)
+Jawaban Eksperimen Praktikum 6 P14
+
+1. `IS NULL` diganti `= NULL`. Tabel di halaman Peminjaman menjadi kosong tanpa
+   pesan error. Di SQL, perbandingan `= NULL` tidak pernah bernilai benar, sehingga tidak
+   ada baris yang lolos. Pengecekan NULL harus memakai `IS NULL`.
+
+2. Meminjam sampai empat kali oleh anggota yang sama. Muncul pesan peringatan bahwa
+   batas peminjaman telah tercapai. Pesan dihasilkan oleh kelas `PeminjamanService`
+   (melempar `AturanPeminjamanException`), lalu controller menampilkannya.
+   Pesan yang tampil: "[tulis bunyi pesan dari layar Anda]".
+
+3. Mengembalikan buku setelah jatuh tempo, lalu membuka tab Buku. Stok bertambah
+   tanpa menekan tombol apa pun karena `PeminjamanService.kembalikan()` ikut memperbarui
+   stok buku. Selain itu, `JendelaUtama` memuat ulang data setiap tab dibuka (event
+   `stateChanged`), sehingga stok terbaru langsung tampil.
+
+### Jawaban Eksperimen Tugas 2 P14
+[Eksperimen Tugas 2 P14.txt](https://github.com/user-attachments/files/36612725/Eksperimen.Tugas.2.P14.txt)
+Jawaban Eksperimen Tugas 2 P14
+
+1. Status Terlambat pada 01/09/2026 sampai 30/09/2026. Status Terlambat berarti belum
+   dikembalikan dan jatuh tempo lebih awal dari tanggal acuan, yaitu hari ini
+   (`LocalDate.now()`). Karena tanggal acuan berubah setiap hari, hasilnya dapat berbeda
+   jika dicoba pada hari lain.
+
+2. Ekspor CSV dibuka di Excel. Ya, kolom Denda dapat dijumlahkan dengan `SUM`.
+   Denda diekspor sebagai angka (misalnya `3000`), bukan teks "Rp3.000", dan pemisah titik
+   koma serta penanda UTF-8 membuat Excel berbahasa Indonesia membaca kolom dengan benar.
+
+3. Cetak ke Microsoft Print to PDF. Judul laporan "SiPerpus, [nama laporan] [tanggal
+   awal] sampai [tanggal akhir]" tampil di bagian atas, dan nomor halaman ("Halaman 1")
+   tampil di bagian bawah setiap halaman.
+
+### Tangkapan layar (screenshot) Test Results
+<img width="1920" height="1080" alt="Screenshot (437)" src="https://github.com/user-attachments/assets/fe6e1df7-01b5-4a7e-a4ef-938ba6a41857" />
+
+### Deklarasi Penggunaan AI P14
+[Deklarasi Penggunaan AI P14.txt](https://github.com/user-attachments/files/36612857/Deklarasi.Penggunaan.AI.P14.txt)
+Deklarasi Penggunaan AI P14
+
+Saya menggunakan Claude (Anthropic) 
+
+1.Untuk membantu memahami langkah-langkah pengerjaan modul 
+
+2.Menjelaskan kode yang belum saya pahami.
+
+3.Membantu Menyusun draf jawaban eksperimen Praktikum agar bahasanya mudah di pahami dan jelas.
+
 
 
 
