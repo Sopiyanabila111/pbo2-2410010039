@@ -444,7 +444,7 @@ Jawaban Eksperimen Tugas 2 P14
 <img width="1920" height="1080" alt="Screenshot (437)" src="https://github.com/user-attachments/assets/fe6e1df7-01b5-4a7e-a4ef-938ba6a41857" />
 
 ### Deklarasi Penggunaan AI P14
-[Deklarasi Penggunaan AI P14.txt](https://github.com/user-attachments/files/36612857/Deklarasi.Penggunaan.AI.P14.txt)
+[Deklarasi Penggunaan AI P14.txt](https://github.com/user-attachments/files/36612912/Deklarasi.Penggunaan.AI.P14.txt)
 Deklarasi Penggunaan AI P14
 
 Saya menggunakan Claude (Anthropic) 
@@ -453,10 +453,7 @@ Saya menggunakan Claude (Anthropic)
 
 2.Menjelaskan kode yang belum saya pahami.
 
-3.Membantu Menyusun draf jawaban eksperimen Praktikum agar bahasanya mudah di pahami dan jelas.
-
-
-
+3.Membantu Menyusun draf jawaban eksperimen Praktikum dan tugas 2 agar bahasanya mudah di pahami dan jelas.
 
 
 
