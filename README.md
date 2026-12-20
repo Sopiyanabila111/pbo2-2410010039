@@ -1,4 +1,4 @@
-[Eksperimen Praktikum 6 P14.txt](https://github.com/user-attachments/files/36612668/Eksperimen.Praktikum.6.P14.txt)# P01 SCREENSHOOT Lingkungan Java, Maven, Git
+# P01 SCREENSHOOT Lingkungan Java, Maven, Git
 <img width="1920" height="1080" alt="Screenshot (230)" src="https://github.com/user-attachments/assets/7f7db4aa-2f7b-431f-b340-e308ef6b1e70" />
 <img width="1920" height="1080" alt="Screenshot (231)" src="https://github.com/user-attachments/assets/80ff49c3-0a91-4cb6-9feb-01fa45a88485" />
 <img width="425" height="92" alt="Screenshot 2026-09-19 194815" src="https://github.com/user-attachments/assets/18b2060f-9fc3-42e3-a1cb-a20c9814cfa0" />
